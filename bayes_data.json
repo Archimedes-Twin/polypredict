@@ -1,7 +1,7 @@
 {
   "SPY": {
     "prior": 50.0,
-    "post": 76.1,
+    "post": 75.9,
     "items": [
       {
         "id": "spy-1",
@@ -14,7 +14,7 @@
         "lr": 1.22,
         "half_life": 90,
         "lr_eff": 1.19,
-        "age": 18,
+        "age": 19,
         "applied": false,
         "group_n": 5,
         "absorbed_by": "spy-3"
@@ -29,8 +29,8 @@
         "dir": "up",
         "lr": 1.22,
         "half_life": 60,
-        "lr_eff": 1.18,
-        "age": 18,
+        "lr_eff": 1.17,
+        "age": 19,
         "applied": false,
         "group_n": 5,
         "absorbed_by": "spy-3"
@@ -46,7 +46,7 @@
         "lr": 1.34,
         "half_life": 120,
         "lr_eff": 1.3,
-        "age": 18,
+        "age": 19,
         "applied": true,
         "group_n": 5
       },
@@ -61,7 +61,7 @@
         "lr": 1.17,
         "half_life": 120,
         "lr_eff": 1.15,
-        "age": 18,
+        "age": 19,
         "applied": false,
         "group_n": 5,
         "absorbed_by": "spy-3"
@@ -77,7 +77,7 @@
         "lr": 1.1,
         "half_life": 60,
         "lr_eff": 1.08,
-        "age": 18,
+        "age": 19,
         "applied": false,
         "group_n": 5,
         "absorbed_by": "spy-3"
@@ -94,7 +94,7 @@
         "lr": 1.2,
         "half_life": 150,
         "lr_eff": 1.14,
-        "age": 67,
+        "age": 68,
         "applied": true,
         "group_n": 1
       },
@@ -110,7 +110,7 @@
         "lr": 1.3,
         "half_life": 60.0,
         "lr_eff": 1.11,
-        "age": 78,
+        "age": 79,
         "applied": true,
         "group_n": 2
       },
@@ -126,7 +126,7 @@
         "lr": 1.2,
         "half_life": 45.0,
         "lr_eff": 1.06,
-        "age": 78,
+        "age": 79,
         "applied": false,
         "group_n": 2,
         "absorbed_by": "spy-7"
@@ -143,7 +143,7 @@
         "lr": 1.3,
         "half_life": 60.0,
         "lr_eff": 1.09,
-        "age": 95,
+        "age": 96,
         "applied": true,
         "group_n": 2
       },
@@ -159,7 +159,7 @@
         "lr": 1.2,
         "half_life": 60.0,
         "lr_eff": 1.06,
-        "age": 95,
+        "age": 96,
         "applied": false,
         "group_n": 2,
         "absorbed_by": "spy-9"
@@ -176,7 +176,7 @@
         "lr": 1.15,
         "half_life": 30.0,
         "lr_eff": 1.02,
-        "age": 95,
+        "age": 96,
         "applied": true,
         "group_n": 1
       },
@@ -192,7 +192,7 @@
         "lr": 1.25,
         "half_life": 120.0,
         "lr_eff": 1.1,
-        "age": 142,
+        "age": 143,
         "applied": true,
         "group_n": 2
       },
@@ -208,7 +208,7 @@
         "lr": 1.2,
         "half_life": 45.0,
         "lr_eff": 1.02,
-        "age": 142,
+        "age": 143,
         "applied": false,
         "group_n": 2,
         "absorbed_by": "spy-12"
@@ -225,7 +225,7 @@
         "lr": 1.2,
         "half_life": 150.0,
         "lr_eff": 1.09,
-        "age": 153,
+        "age": 154,
         "applied": true,
         "group_n": 1
       },
@@ -241,7 +241,7 @@
         "lr": 1.3,
         "half_life": 60,
         "lr_eff": 1.06,
-        "age": 134,
+        "age": 135,
         "applied": true,
         "group_n": 1
       },
@@ -257,7 +257,7 @@
         "lr": 1.17,
         "half_life": 60,
         "lr_eff": 1.14,
-        "age": 14,
+        "age": 15,
         "applied": true,
         "group_n": 1
       },
@@ -273,7 +273,7 @@
         "lr": 1.13,
         "half_life": 30,
         "lr_eff": 1.09,
-        "age": 14,
+        "age": 15,
         "applied": true,
         "group_n": 1
       },
@@ -289,7 +289,7 @@
         "lr": 1.35,
         "half_life": 180.0,
         "lr_eff": 1.34,
-        "age": 8,
+        "age": 9,
         "applied": true,
         "group_n": 1
       }
@@ -298,8 +298,8 @@
     "source": "market prior + video evidence"
   },
   "QQQ": {
-    "prior": 6.1,
-    "post": 7.7,
+    "prior": 10.3,
+    "post": 12.9,
     "items": [
       {
         "id": "qqq-1",
@@ -311,7 +311,7 @@
         "lr": 1.27,
         "half_life": 30,
         "lr_eff": 1.17,
-        "age": 18
+        "age": 19
       },
       {
         "id": "qqq-2",
@@ -323,7 +323,7 @@
         "lr": 1.15,
         "half_life": 150,
         "lr_eff": 1.14,
-        "age": 18
+        "age": 19
       },
       {
         "id": "qqq-3",
@@ -336,7 +336,7 @@
         "half_life": 90,
         "video_id": "tKygzktysRk",
         "lr_eff": 1.25,
-        "age": 21
+        "age": 22
       },
       {
         "id": "qqq-4",
@@ -350,7 +350,7 @@
         "lr": 1.2,
         "half_life": 90.0,
         "lr_eff": 1.08,
-        "age": 112,
+        "age": 113,
         "applied": true,
         "group_n": 1
       },
@@ -366,7 +366,7 @@
         "lr": 1.2,
         "half_life": 45.0,
         "lr_eff": 1.04,
-        "age": 95,
+        "age": 96,
         "applied": true,
         "group_n": 1
       },
@@ -382,7 +382,7 @@
         "lr": 1.3,
         "half_life": 60,
         "lr_eff": 1.06,
-        "age": 134,
+        "age": 135,
         "applied": true,
         "group_n": 1
       },
@@ -398,7 +398,7 @@
         "lr": 1.17,
         "half_life": 60,
         "lr_eff": 1.14,
-        "age": 14,
+        "age": 15,
         "applied": true,
         "group_n": 2
       },
@@ -414,7 +414,7 @@
         "lr": 1.17,
         "half_life": 60,
         "lr_eff": 1.14,
-        "age": 14,
+        "age": 15,
         "applied": false,
         "group_n": 2,
         "absorbed_by": "qqq-7"
@@ -431,7 +431,7 @@
         "lr": 1.15,
         "half_life": 60,
         "lr_eff": 1.15,
-        "age": 1,
+        "age": 2,
         "applied": true,
         "group_n": 1
       }
@@ -440,8 +440,8 @@
     "source": "market prior + video evidence"
   },
   "SCHD": {
-    "prior": 93.9,
-    "post": 95.3,
+    "prior": 89.7,
+    "post": 92.0,
     "items": [
       {
         "id": "schd-1",
@@ -453,8 +453,8 @@
         "dir": "up",
         "lr": 1.34,
         "half_life": 60,
-        "lr_eff": 1.27,
-        "age": 18,
+        "lr_eff": 1.26,
+        "age": 19,
         "applied": true,
         "group_n": 2
       },
@@ -469,7 +469,7 @@
         "lr": 1.17,
         "half_life": 90,
         "lr_eff": 1.15,
-        "age": 18,
+        "age": 19,
         "applied": false,
         "group_n": 2,
         "absorbed_by": "schd-1"
@@ -486,7 +486,7 @@
         "lr": 1.25,
         "half_life": 60,
         "lr_eff": 1.05,
-        "age": 134,
+        "age": 135,
         "applied": true,
         "group_n": 1
       }
@@ -507,8 +507,8 @@
         "dir": "up",
         "lr": 1.22,
         "half_life": 60,
-        "lr_eff": 1.18,
-        "age": 18
+        "lr_eff": 1.17,
+        "age": 19
       }
     ],
     "resolution": "Consistent with the existing bullish view (tight HY OAS + pricing power); no conflict.",
@@ -516,7 +516,7 @@
   },
   "XLP": {
     "prior": 50.0,
-    "post": 55.2,
+    "post": 55.1,
     "items": [
       {
         "id": "xlp-1",
@@ -527,8 +527,8 @@
         "dir": "up",
         "lr": 1.22,
         "half_life": 60,
-        "lr_eff": 1.18,
-        "age": 18
+        "lr_eff": 1.17,
+        "age": 19
       },
       {
         "id": "xlp-2",
@@ -542,7 +542,7 @@
         "lr": 1.25,
         "half_life": 60,
         "lr_eff": 1.05,
-        "age": 134,
+        "age": 135,
         "applied": true,
         "group_n": 1
       }
@@ -552,7 +552,7 @@
   },
   "XLF": {
     "prior": 50.0,
-    "post": 54.5,
+    "post": 54.4,
     "items": [
       {
         "id": "xlf-1",
@@ -564,7 +564,7 @@
         "lr": 1.17,
         "half_life": 30,
         "lr_eff": 1.11,
-        "age": 18
+        "age": 19
       },
       {
         "id": "xlf-2",
@@ -577,8 +577,8 @@
         "dir": "up",
         "lr": 1.3,
         "half_life": 120,
-        "lr_eff": 1.2,
-        "age": 67,
+        "lr_eff": 1.19,
+        "age": 68,
         "applied": true,
         "group_n": 1
       },
@@ -594,7 +594,7 @@
         "lr": 1.25,
         "half_life": 45.0,
         "lr_eff": 1.07,
-        "age": 78,
+        "age": 79,
         "applied": true,
         "group_n": 1
       },
@@ -609,8 +609,8 @@
         "dir": "down",
         "lr": 1.21,
         "half_life": 60,
-        "lr_eff": 1.19,
-        "age": 10,
+        "lr_eff": 1.18,
+        "age": 11,
         "applied": true,
         "group_n": 1
       }
@@ -619,8 +619,8 @@
     "source": "market prior + video evidence"
   },
   "XLC": {
-    "prior": 6.1,
-    "post": 5.7,
+    "prior": 10.3,
+    "post": 9.7,
     "items": [
       {
         "id": "xlc-1",
@@ -631,8 +631,8 @@
         "dir": "down",
         "lr": 1.2,
         "half_life": 30,
-        "lr_eff": 1.13,
-        "age": 18
+        "lr_eff": 1.12,
+        "age": 19
       },
       {
         "id": "xlc-2",
@@ -645,7 +645,7 @@
         "half_life": 90,
         "video_id": "tKygzktysRk",
         "lr_eff": 1.23,
-        "age": 21
+        "age": 22
       },
       {
         "id": "xlc-3",
@@ -659,7 +659,7 @@
         "lr": 1.2,
         "half_life": 180,
         "lr_eff": 1.17,
-        "age": 37,
+        "age": 38,
         "applied": true,
         "group_n": 1
       }
@@ -681,7 +681,7 @@
         "lr": 1.13,
         "half_life": 30,
         "lr_eff": 1.08,
-        "age": 18
+        "age": 19
       },
       {
         "id": "xle-2",
@@ -695,7 +695,7 @@
         "lr": 1.17,
         "half_life": 90,
         "lr_eff": 1.1,
-        "age": 67,
+        "age": 68,
         "applied": true,
         "group_n": 1
       }
@@ -718,8 +718,8 @@
         "dir": "down",
         "lr": 1.3,
         "half_life": 120,
-        "lr_eff": 1.2,
-        "age": 67,
+        "lr_eff": 1.19,
+        "age": 68,
         "applied": true,
         "group_n": 1
       }
@@ -728,8 +728,8 @@
     "source": "market prior + video evidence"
   },
   "IBIT": {
-    "prior": 6.1,
-    "post": 5.1,
+    "prior": 10.3,
+    "post": 8.8,
     "items": [
       {
         "id": "ibit-2",
@@ -743,7 +743,7 @@
         "lr": 1.2,
         "half_life": 90,
         "lr_eff": 1.2,
-        "age": 1,
+        "age": 2,
         "applied": true,
         "group_n": 1
       }
@@ -766,7 +766,7 @@
         "half_life": 120,
         "video_id": "tKygzktysRk",
         "lr_eff": 1.24,
-        "age": 21
+        "age": 22
       },
       {
         "id": "nvda-2",
@@ -779,7 +779,7 @@
         "half_life": 180,
         "video_id": "tKygzktysRk",
         "lr_eff": 1.14,
-        "age": 21
+        "age": 22
       },
       {
         "id": "nvda-3",
@@ -793,7 +793,7 @@
         "lr": 1.2,
         "half_life": 30.0,
         "lr_eff": 1.03,
-        "age": 78,
+        "age": 79,
         "applied": true,
         "group_n": 1
       },
@@ -809,7 +809,7 @@
         "lr": 1.3,
         "half_life": 60.0,
         "lr_eff": 1.07,
-        "age": 112,
+        "age": 113,
         "applied": true,
         "group_n": 1
       },
@@ -825,7 +825,7 @@
         "lr": 1.2,
         "half_life": 90.0,
         "lr_eff": 1.08,
-        "age": 112,
+        "age": 113,
         "applied": true,
         "group_n": 1
       },
@@ -841,7 +841,7 @@
         "lr": 1.3,
         "half_life": 30.0,
         "lr_eff": 1.24,
-        "age": 8,
+        "age": 9,
         "applied": true,
         "group_n": 1
       },
@@ -857,7 +857,7 @@
         "lr": 1.15,
         "half_life": 30.0,
         "lr_eff": 1.12,
-        "age": 8,
+        "age": 9,
         "applied": true,
         "group_n": 1
       },
@@ -873,7 +873,7 @@
         "lr": 1.25,
         "half_life": 120.0,
         "lr_eff": 1.24,
-        "age": 8,
+        "age": 9,
         "applied": true,
         "group_n": 1
       },
@@ -889,7 +889,7 @@
         "lr": 1.3,
         "half_life": 120.0,
         "lr_eff": 1.28,
-        "age": 8,
+        "age": 9,
         "applied": true,
         "group_n": 1
       },
@@ -905,7 +905,7 @@
         "lr": 1.2,
         "half_life": 180.0,
         "lr_eff": 1.19,
-        "age": 8,
+        "age": 9,
         "applied": true,
         "group_n": 1
       }
@@ -913,16 +913,16 @@
     "resolution": "",
     "source": "neutral prior + video evidence",
     "watch": true,
-    "last": 137.31,
-    "ret6": -38.6,
-    "ret1": -35.3,
-    "dd": -42.6,
+    "last": 125.53,
+    "ret6": -42.8,
+    "ret1": -40.8,
+    "dd": -47.5,
     "added": "2026-11-02",
     "found_in": "Adam Khoo video Nov 2 (oq3B28tS6c4)"
   },
   "MU": {
     "prior": 50,
-    "post": 44.2,
+    "post": 44.3,
     "items": [
       {
         "id": "mu-1",
@@ -935,7 +935,7 @@
         "half_life": 30,
         "video_id": "tKygzktysRk",
         "lr_eff": 1.13,
-        "age": 21
+        "age": 22
       },
       {
         "id": "mu-2",
@@ -949,7 +949,7 @@
         "lr": 1.15,
         "half_life": 60.0,
         "lr_eff": 1.05,
-        "age": 93,
+        "age": 94,
         "applied": true,
         "group_n": 1
       },
@@ -965,7 +965,7 @@
         "lr": 1.25,
         "half_life": 60.0,
         "lr_eff": 1.06,
-        "age": 112,
+        "age": 113,
         "applied": true,
         "group_n": 1
       }
@@ -973,16 +973,16 @@
     "resolution": "",
     "source": "neutral prior + video evidence",
     "watch": true,
-    "last": 619.09,
-    "ret6": -15.4,
-    "ret1": -27.7,
-    "dd": -49.0,
+    "last": 594.51,
+    "ret6": -22.0,
+    "ret1": -30.6,
+    "dd": -51.0,
     "added": "2026-11-02",
     "found_in": "Adam Khoo video Nov 2"
   },
   "AMD": {
     "prior": 50,
-    "post": 46.9,
+    "post": 47.0,
     "items": [
       {
         "id": "amd-1",
@@ -995,22 +995,22 @@
         "half_life": 30,
         "video_id": "tKygzktysRk",
         "lr_eff": 1.13,
-        "age": 21
+        "age": 22
       }
     ],
     "resolution": "",
     "source": "neutral prior + video evidence",
     "watch": true,
-    "last": 442.36,
-    "ret6": -1.2,
-    "ret1": -12.9,
-    "dd": -31.9,
+    "last": 424.39,
+    "ret6": -5.6,
+    "ret1": -16.4,
+    "dd": -34.7,
     "added": "2026-11-02",
     "found_in": "Adam Khoo video Nov 2"
   },
   "INTC": {
     "prior": 50,
-    "post": 46.4,
+    "post": 46.5,
     "items": [
       {
         "id": "intc-1",
@@ -1023,22 +1023,22 @@
         "half_life": 30,
         "video_id": "tKygzktysRk",
         "lr_eff": 1.15,
-        "age": 21
+        "age": 22
       }
     ],
     "resolution": "",
     "source": "neutral prior + video evidence",
     "watch": true,
-    "last": 54.25,
-    "ret6": -54.4,
-    "ret1": -36.5,
-    "dd": -61.5,
+    "last": 51.28,
+    "ret6": -56.7,
+    "ret1": -40.0,
+    "dd": -63.6,
     "added": "2026-11-02",
     "found_in": "Adam Khoo video Nov 2"
   },
   "ARM": {
     "prior": 50,
-    "post": 46.9,
+    "post": 47.0,
     "items": [
       {
         "id": "arm-1",
@@ -1051,22 +1051,22 @@
         "half_life": 30,
         "video_id": "tKygzktysRk",
         "lr_eff": 1.13,
-        "age": 21
+        "age": 22
       }
     ],
     "resolution": "",
     "source": "neutral prior + video evidence",
     "watch": true,
-    "last": 161.1,
-    "ret6": -37.2,
-    "ret1": -23.3,
-    "dd": -63.3,
+    "last": 152.2,
+    "ret6": -49.0,
+    "ret1": -27.6,
+    "dd": -65.4,
     "added": "2026-11-02",
     "found_in": "Adam Khoo video Nov 2"
   },
   "SNDK": {
     "prior": 50,
-    "post": 46.9,
+    "post": 47.0,
     "items": [
       {
         "id": "sndk-1",
@@ -1079,22 +1079,22 @@
         "half_life": 30,
         "video_id": "tKygzktysRk",
         "lr_eff": 1.13,
-        "age": 21
+        "age": 22
       }
     ],
     "resolution": "",
     "source": "neutral prior + video evidence",
     "watch": true,
-    "last": 82.15,
-    "ret6": -52.8,
-    "ret1": -47.9,
-    "dd": -71.9,
+    "last": 94.39,
+    "ret6": -51.0,
+    "ret1": -45.2,
+    "dd": -67.7,
     "added": "2026-11-02",
     "found_in": "Adam Khoo video Nov 2"
   },
   "GOOGL": {
     "prior": 50,
-    "post": 62.4,
+    "post": 62.3,
     "items": [
       {
         "id": "googl-1",
@@ -1107,7 +1107,7 @@
         "half_life": 90,
         "video_id": "tKygzktysRk",
         "lr_eff": 1.23,
-        "age": 21
+        "age": 22
       },
       {
         "id": "googl-2",
@@ -1120,7 +1120,7 @@
         "half_life": 30,
         "video_id": "tKygzktysRk",
         "lr_eff": 1.09,
-        "age": 21
+        "age": 22
       },
       {
         "id": "googl-3",
@@ -1134,7 +1134,7 @@
         "lr": 1.2,
         "half_life": 120,
         "lr_eff": 1.13,
-        "age": 67,
+        "age": 68,
         "applied": true,
         "group_n": 1
       },
@@ -1150,7 +1150,7 @@
         "lr": 1.15,
         "half_life": 90.0,
         "lr_eff": 1.07,
-        "age": 93,
+        "age": 94,
         "applied": true,
         "group_n": 1
       },
@@ -1166,7 +1166,7 @@
         "lr": 1.3,
         "half_life": 90,
         "lr_eff": 1.07,
-        "age": 171,
+        "age": 172,
         "applied": true,
         "group_n": 1
       },
@@ -1182,7 +1182,7 @@
         "lr": 1.13,
         "half_life": 90,
         "lr_eff": 1.12,
-        "age": 14,
+        "age": 15,
         "applied": true,
         "group_n": 1
       },
@@ -1198,7 +1198,7 @@
         "lr": 1.13,
         "half_life": 60,
         "lr_eff": 1.01,
-        "age": 224,
+        "age": 225,
         "applied": true,
         "group_n": 1
       }
@@ -1206,16 +1206,16 @@
     "resolution": "",
     "source": "neutral prior + video evidence",
     "watch": true,
-    "last": 278.22,
-    "ret6": -28.5,
-    "ret1": -14.2,
-    "dd": -28.7,
+    "last": 265.29,
+    "ret6": -31.6,
+    "ret1": -18.2,
+    "dd": -32.0,
     "added": "2026-11-02",
     "found_in": "Adam Khoo video Oct 30 (tKygzktysRk)"
   },
   "META": {
     "prior": 50,
-    "post": 68.9,
+    "post": 68.8,
     "items": [
       {
         "id": "meta-1",
@@ -1228,7 +1228,7 @@
         "half_life": 90,
         "video_id": "tKygzktysRk",
         "lr_eff": 1.22,
-        "age": 21
+        "age": 22
       },
       {
         "id": "meta-2",
@@ -1241,7 +1241,7 @@
         "half_life": 30,
         "video_id": "tKygzktysRk",
         "lr_eff": 1.09,
-        "age": 21
+        "age": 22
       },
       {
         "id": "meta-3",
@@ -1254,8 +1254,8 @@
         "dir": "up",
         "lr": 1.3,
         "half_life": 60,
-        "lr_eff": 1.19,
-        "age": 37,
+        "lr_eff": 1.18,
+        "age": 38,
         "applied": true,
         "group_n": 1
       },
@@ -1271,7 +1271,7 @@
         "lr": 1.3,
         "half_life": 60.0,
         "lr_eff": 1.09,
-        "age": 98,
+        "age": 99,
         "applied": true,
         "group_n": 1
       },
@@ -1287,7 +1287,7 @@
         "lr": 1.25,
         "half_life": 60.0,
         "lr_eff": 1.06,
-        "age": 112,
+        "age": 113,
         "applied": true,
         "group_n": 1
       },
@@ -1303,7 +1303,7 @@
         "lr": 1.25,
         "half_life": 90.0,
         "lr_eff": 1.11,
-        "age": 95,
+        "age": 96,
         "applied": true,
         "group_n": 1
       },
@@ -1318,8 +1318,8 @@
         "dir": "up",
         "lr": 1.35,
         "half_life": 90.0,
-        "lr_eff": 1.14,
-        "age": 112,
+        "lr_eff": 1.13,
+        "age": 113,
         "applied": true,
         "group_n": 1
       },
@@ -1335,7 +1335,7 @@
         "lr": 1.13,
         "half_life": 90,
         "lr_eff": 1.12,
-        "age": 14,
+        "age": 15,
         "applied": true,
         "group_n": 1
       },
@@ -1351,7 +1351,7 @@
         "lr": 1.13,
         "half_life": 90,
         "lr_eff": 1.03,
-        "age": 200,
+        "age": 201,
         "applied": true,
         "group_n": 1
       }
@@ -1359,10 +1359,10 @@
     "resolution": "",
     "source": "neutral prior + video evidence",
     "watch": true,
-    "last": 577.46,
-    "ret6": -4.6,
-    "ret1": -11.0,
-    "dd": -25.7,
+    "last": 560.84,
+    "ret6": -7.7,
+    "ret1": -13.6,
+    "dd": -27.9,
     "added": "2026-11-02",
     "found_in": "Adam Khoo video Oct 30"
   },
@@ -1381,7 +1381,7 @@
         "half_life": 90,
         "video_id": "tKygzktysRk",
         "lr_eff": 1.23,
-        "age": 21
+        "age": 22
       },
       {
         "id": "amzn-2",
@@ -1394,7 +1394,7 @@
         "half_life": 30,
         "video_id": "tKygzktysRk",
         "lr_eff": 1.09,
-        "age": 21
+        "age": 22
       },
       {
         "id": "amzn-3",
@@ -1408,7 +1408,7 @@
         "lr": 1.25,
         "half_life": 90,
         "lr_eff": 1.06,
-        "age": 172,
+        "age": 173,
         "applied": true,
         "group_n": 1
       },
@@ -1424,7 +1424,7 @@
         "lr": 1.13,
         "half_life": 90,
         "lr_eff": 1.02,
-        "age": 224,
+        "age": 225,
         "applied": true,
         "group_n": 1
       }
@@ -1432,16 +1432,16 @@
     "resolution": "",
     "source": "neutral prior + video evidence",
     "watch": true,
-    "last": 254.21,
-    "ret6": -4.1,
-    "ret1": 1.5,
-    "dd": -10.5,
+    "last": 246.82,
+    "ret6": -8.1,
+    "ret1": -1.4,
+    "dd": -13.1,
     "added": "2026-11-02",
     "found_in": "Adam Khoo video Oct 30"
   },
   "MSFT": {
     "prior": 50,
-    "post": 65.3,
+    "post": 65.2,
     "items": [
       {
         "id": "msft-1",
@@ -1454,7 +1454,7 @@
         "half_life": 90,
         "video_id": "tKygzktysRk",
         "lr_eff": 1.18,
-        "age": 21
+        "age": 22
       },
       {
         "id": "msft-2",
@@ -1468,7 +1468,7 @@
         "lr": 1.2,
         "half_life": 120,
         "lr_eff": 1.13,
-        "age": 67,
+        "age": 68,
         "applied": true,
         "group_n": 1
       },
@@ -1484,7 +1484,7 @@
         "lr": 1.3,
         "half_life": 60.0,
         "lr_eff": 1.09,
-        "age": 98,
+        "age": 99,
         "applied": true,
         "group_n": 1
       },
@@ -1500,7 +1500,7 @@
         "lr": 1.3,
         "half_life": 60.0,
         "lr_eff": 1.07,
-        "age": 112,
+        "age": 113,
         "applied": true,
         "group_n": 1
       },
@@ -1516,7 +1516,7 @@
         "lr": 1.2,
         "half_life": 90.0,
         "lr_eff": 1.09,
-        "age": 95,
+        "age": 96,
         "applied": true,
         "group_n": 1
       },
@@ -1532,7 +1532,7 @@
         "lr": 1.25,
         "half_life": 90.0,
         "lr_eff": 1.1,
-        "age": 112,
+        "age": 113,
         "applied": true,
         "group_n": 1
       }
@@ -1540,10 +1540,10 @@
     "resolution": "",
     "source": "neutral prior + video evidence",
     "watch": true,
-    "last": 493.16,
-    "ret6": 17.1,
-    "ret1": -5.4,
-    "dd": -11.3,
+    "last": 484.52,
+    "ret6": 15.6,
+    "ret1": -7.0,
+    "dd": -12.8,
     "added": "2026-11-02",
     "found_in": "Adam Khoo video Oct 30"
   },
@@ -1563,7 +1563,7 @@
         "lr": 1.25,
         "half_life": 180,
         "lr_eff": 1.21,
-        "age": 37,
+        "age": 38,
         "applied": true,
         "group_n": 1
       }
@@ -1571,10 +1571,10 @@
     "resolution": "",
     "source": "neutral prior + video evidence",
     "watch": true,
-    "last": 128.49,
-    "ret6": -1.2,
-    "ret1": -25.7,
-    "dd": -34.0,
+    "last": 124.56,
+    "ret6": -3.8,
+    "ret1": -28.0,
+    "dd": -36.0,
     "added": "2026-11-02",
     "found_in": "Adam Khoo video Oct 14 (g-yguWtahHw)"
   },
@@ -1594,7 +1594,7 @@
         "lr": 1.25,
         "half_life": 180,
         "lr_eff": 1.21,
-        "age": 37,
+        "age": 38,
         "applied": true,
         "group_n": 1
       }
@@ -1602,10 +1602,10 @@
     "resolution": "",
     "source": "neutral prior + video evidence",
     "watch": true,
-    "last": 234.0,
-    "ret6": 44.0,
-    "ret1": -1.7,
-    "dd": -16.1,
+    "last": 229.44,
+    "ret6": 41.6,
+    "ret1": -3.6,
+    "dd": -17.7,
     "added": "2026-11-02",
     "found_in": "Adam Khoo video Oct 14 (g-yguWtahHw)"
   },
@@ -1625,7 +1625,7 @@
         "lr": 1.25,
         "half_life": 180,
         "lr_eff": 1.21,
-        "age": 37,
+        "age": 38,
         "applied": true,
         "group_n": 1
       }
@@ -1633,10 +1633,10 @@
     "resolution": "",
     "source": "neutral prior + video evidence",
     "watch": true,
-    "last": 354.23,
-    "ret6": 43.6,
-    "ret1": -0.2,
-    "dd": -15.6,
+    "last": 343.32,
+    "ret6": 35.7,
+    "ret1": -3.3,
+    "dd": -18.2,
     "added": "2026-11-02",
     "found_in": "Adam Khoo video Oct 14 (g-yguWtahHw)"
   },
@@ -1656,7 +1656,7 @@
         "lr": 1.26,
         "half_life": 120,
         "lr_eff": 1.17,
-        "age": 67,
+        "age": 68,
         "applied": true,
         "group_n": 1
       }
@@ -1664,10 +1664,10 @@
     "resolution": "",
     "source": "neutral prior + video evidence",
     "watch": true,
-    "last": 261.96,
-    "ret6": 56.9,
-    "ret1": -16.6,
-    "dd": -29.0,
+    "last": 254.82,
+    "ret6": 53.9,
+    "ret1": -18.8,
+    "dd": -30.9,
     "added": "2026-11-02",
     "found_in": "Adam Khoo video Sep 14 (t9P3BKPndnI)"
   },
@@ -1687,7 +1687,7 @@
         "lr": 1.26,
         "half_life": 120,
         "lr_eff": 1.17,
-        "age": 67,
+        "age": 68,
         "applied": true,
         "group_n": 1
       }
@@ -1695,16 +1695,16 @@
     "resolution": "",
     "source": "neutral prior + video evidence",
     "watch": true,
-    "last": 281.27,
-    "ret6": 33.9,
-    "ret1": -7.4,
-    "dd": -22.1,
+    "last": 274.96,
+    "ret6": 29.3,
+    "ret1": -9.4,
+    "dd": -23.8,
     "added": "2026-11-02",
     "found_in": "Adam Khoo video Sep 14 (t9P3BKPndnI)"
   },
   "IONQ": {
     "prior": 50,
-    "post": 44.8,
+    "post": 44.9,
     "items": [
       {
         "id": "ionq-1",
@@ -1718,7 +1718,7 @@
         "lr": 1.26,
         "half_life": 120,
         "lr_eff": 1.17,
-        "age": 67,
+        "age": 68,
         "applied": true,
         "group_n": 1
       },
@@ -1734,7 +1734,7 @@
         "lr": 1.2,
         "half_life": 60.0,
         "lr_eff": 1.05,
-        "age": 112,
+        "age": 113,
         "applied": true,
         "group_n": 1
       }
@@ -1742,10 +1742,10 @@
     "resolution": "",
     "source": "neutral prior + video evidence",
     "watch": true,
-    "last": 21.76,
-    "ret6": -58.5,
-    "ret1": -30.2,
-    "dd": -69.8,
+    "last": 20.72,
+    "ret6": -64.8,
+    "ret1": -33.5,
+    "dd": -71.3,
     "added": "2026-11-02",
     "found_in": "Adam Khoo video Sep 14 (t9P3BKPndnI)"
   },
@@ -1765,7 +1765,7 @@
         "lr": 1.25,
         "half_life": 90,
         "lr_eff": 1.08,
-        "age": 134,
+        "age": 135,
         "applied": true,
         "group_n": 1
       }
@@ -1773,16 +1773,16 @@
     "resolution": "",
     "source": "neutral prior + video evidence",
     "watch": true,
-    "last": 110.39,
-    "ret6": 14.0,
-    "ret1": 7.5,
-    "dd": -0.5,
+    "last": 108.82,
+    "ret6": 13.2,
+    "ret1": 6.0,
+    "dd": -1.9,
     "added": "2026-11-05",
     "found_in": "Adam Khoo highlight Bs25DN_1ZUs (2026-07-09)"
   },
   "NOW": {
     "prior": 50,
-    "post": 50.7,
+    "post": 50.6,
     "items": [
       {
         "id": "now-1",
@@ -1796,7 +1796,7 @@
         "lr": 1.13,
         "half_life": 90,
         "lr_eff": 1.03,
-        "age": 200,
+        "age": 201,
         "applied": true,
         "group_n": 1
       }
@@ -1804,10 +1804,10 @@
     "resolution": "",
     "source": "neutral prior + video evidence",
     "watch": true,
-    "last": 91.46,
-    "ret6": -11.5,
-    "ret1": -41.7,
-    "dd": -42.5,
+    "last": 87.61,
+    "ret6": -12.1,
+    "ret1": -44.2,
+    "dd": -44.9,
     "added": "2026-11-06",
     "found_in": "Adam Khoo \u2014 Stock Market too Expensive? (2026-05-04)"
   },
@@ -1827,7 +1827,7 @@
         "lr": 1.15,
         "half_life": 60,
         "lr_eff": 1.13,
-        "age": 10,
+        "age": 11,
         "applied": true,
         "group_n": 1
       }
@@ -1835,10 +1835,10 @@
     "resolution": "Singapore bank (Khoo dividend portfolio proxy)",
     "source": "neutral prior + video evidence",
     "watch": true,
-    "last": 27.42,
-    "ret6": 18.0,
-    "ret1": -4.8,
-    "dd": -15.0,
+    "last": 26.54,
+    "ret6": 14.2,
+    "ret1": -8.9,
+    "dd": -17.8,
     "added": "2026-11-10",
     "found_in": "Adam Khoo \u2014 Are the 3 Singapore Banks Cheap Enough? Buy DBS, UOB or OCBC? (2026-11-10)"
   },
@@ -1858,7 +1858,7 @@
         "lr": 1.15,
         "half_life": 60,
         "lr_eff": 1.13,
-        "age": 10,
+        "age": 11,
         "applied": true,
         "group_n": 1
       }
@@ -1866,16 +1866,16 @@
     "resolution": "Singapore bank (Khoo dividend portfolio proxy)",
     "source": "neutral prior + video evidence",
     "watch": true,
-    "last": 36.14,
-    "ret6": -3.9,
-    "ret1": -12.7,
-    "dd": -19.6,
+    "last": 35.42,
+    "ret6": -5.8,
+    "ret1": -15.7,
+    "dd": -21.2,
     "added": "2026-11-10",
     "found_in": "Adam Khoo \u2014 Are the 3 Singapore Banks Cheap Enough? Buy DBS, UOB or OCBC? (2026-11-10)"
   },
   "SMCI": {
     "prior": 50,
-    "post": 32.9,
+    "post": 33.0,
     "items": [
       {
         "id": "smci-1",
@@ -1888,8 +1888,8 @@
         "dir": "down",
         "lr": 1.25,
         "half_life": 120.0,
-        "lr_eff": 1.24,
-        "age": 9,
+        "lr_eff": 1.23,
+        "age": 10,
         "applied": true,
         "group_n": 1
       },
@@ -1904,8 +1904,8 @@
         "dir": "down",
         "lr": 1.35,
         "half_life": 180.0,
-        "lr_eff": 1.34,
-        "age": 9,
+        "lr_eff": 1.33,
+        "age": 10,
         "applied": true,
         "group_n": 1
       },
@@ -1920,8 +1920,8 @@
         "dir": "down",
         "lr": 1.25,
         "half_life": 120.0,
-        "lr_eff": 1.24,
-        "age": 9,
+        "lr_eff": 1.23,
+        "age": 10,
         "applied": true,
         "group_n": 1
       }
@@ -1929,16 +1929,16 @@
     "resolution": "",
     "source": "neutral prior + video evidence",
     "watch": true,
-    "last": 22.64,
-    "ret6": -32.4,
-    "ret1": -32.9,
-    "dd": -54.9,
+    "last": 21.65,
+    "ret6": -35.3,
+    "ret1": -35.8,
+    "dd": -56.8,
     "added": "2026-11-11",
     "found_in": "Adam Khoo video Nov 11 (Z3_2Nd-lSrg)"
   },
   "ANT": {
     "prior": 50,
-    "post": 43.5,
+    "post": 43.6,
     "items": [
       {
         "id": "ant-1",
@@ -1952,7 +1952,7 @@
         "lr": 1.25,
         "half_life": 150,
         "lr_eff": 1.25,
-        "age": 1,
+        "age": 2,
         "applied": false,
         "group_n": 4,
         "absorbed_by": "ant-2"
@@ -1969,7 +1969,7 @@
         "lr": 1.3,
         "half_life": 120,
         "lr_eff": 1.3,
-        "age": 1,
+        "age": 2,
         "applied": true,
         "group_n": 4
       },
@@ -1985,7 +1985,7 @@
         "lr": 1.2,
         "half_life": 180,
         "lr_eff": 1.2,
-        "age": 1,
+        "age": 2,
         "applied": false,
         "group_n": 4,
         "absorbed_by": "ant-2"
@@ -2001,8 +2001,8 @@
         "dir": "down",
         "lr": 1.15,
         "half_life": 30,
-        "lr_eff": 1.15,
-        "age": 1,
+        "lr_eff": 1.14,
+        "age": 2,
         "applied": false,
         "group_n": 4,
         "absorbed_by": "ant-2"
@@ -2011,16 +2011,16 @@
     "resolution": "",
     "source": "neutral prior + video evidence",
     "watch": true,
-    "last": 87.78,
-    "ret6": -9.7,
-    "ret1": -9.7,
-    "dd": -9.7,
+    "last": 88.91,
+    "ret6": -8.5,
+    "ret1": -8.5,
+    "dd": -8.5,
     "added": "2026-11-19",
     "found_in": "Adam Khoo \u2014 Anthropic (ANT) $1.5 Trillion IPO! Am I Buying? (2026-11-19)"
   },
   "_meta": {
-    "generated_at": 1795191444.3093798,
-    "started_at": 1795191441.1592972,
-    "run_date": "2026-11-20"
+    "generated_at": 1795277739.1243458,
+    "started_at": 1795277735.6192217,
+    "run_date": "2026-11-21"
   }
 }
